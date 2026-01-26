@@ -1,0 +1,14 @@
+[Unit]
+Description=DuckDNS Updater
+After=network.target
+
+[Service]
+User=duckdns
+Group=duckdns
+ExecStart=/usr/local/bin/duckdns-updater
+Restart=always
+EnvironmentFile=/etc/duckdns/config.toml
+LogOutput=/var/log/duckdns/duckdns.log
+
+[Install]
+WantedBy=multi-user.target

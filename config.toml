@@ -1,0 +1,5 @@
+refresh_rate = 4
+duckdns_token = "4713f66a-b328-4fae-ae1b-4b70f33a0cb0"
+duckdns_url = "https://www.duckdns.org/update"
+
+domains = ["katalystlab"]
